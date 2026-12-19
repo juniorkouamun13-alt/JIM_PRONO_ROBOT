@@ -1,46 +1,247 @@
-# Pronostics du 2026-12-18
+# Pronostics du 2026-12-19
 
 
 ## Bundesliga
 
-- **FC Bayern München - SV Werder Bremen** (19:30 UTC)
-  - 1: 69% | N: 17% | 2: 14%
-  - Buts : 2.5 - 1.0 | score probable : 2-1 | +2,5 : 67% | 2 marquent : 58%
-  - Tirs cadrés : 6.7 - 4.1 (total 10.8) | +10,5 : 52%
-  - Corners : 8.1 - 2.8 (total 11.0) | +10,5 : 54%
-  - Fautes : 8.5 - 9.2 (total 17.7) | +17,5 : 51%
-  - Cartons jaunes : 1.0 - 2.4 (total 3.4) | +3,5 : 44%
+- **SV 07 Elversberg - Hamburger SV** (14:30 UTC)
+  - 1: 69% | N: 17% | 2: 15%
+  - Buts : 2.6 - 1.1 | score probable : 2-1 | +2,5 : 72% | 2 marquent : 63%
+  - Tirs cadrés : 6.2 - 3.5 (total 9.7) | +9,5 : 50%
+  - Corners : 5.1 - 5.1 (total 10.2) | +10,5 : 44%
+  - Fautes : 12.2 - 13.5 (total 25.6) | +25,5 : 50%
+  - Cartons jaunes : 1.6 - 2.1 (total 3.7) | +3,5 : 51%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Bayer 04 Leverkusen - Eintracht Frankfurt** (14:30 UTC)
+  - 1: 73% | N: 15% | 2: 12%
+  - Buts : 2.8 - 1.1 | score probable : 2-1 | +2,5 : 75% | 2 marquent : 63%
+  - Tirs cadrés : 7.1 - 3.9 (total 11.1) | +11,5 : 43%
+  - Corners : 6.5 - 4.2 (total 10.7) | +10,5 : 51%
+  - Fautes : 10.7 - 10.5 (total 21.2) | +21,5 : 46%
+  - Cartons jaunes : 2.2 - 2.7 (total 4.9) | +4,5 : 54%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **1. FSV Mainz 05 - 1. FC Köln** (14:30 UTC)
+  - 1: 43% | N: 22% | 2: 35%
+  - Buts : 1.8 - 1.6 | score probable : 1-1 | +2,5 : 66% | 2 marquent : 67%
+  - Tirs cadrés : 6.2 - 5.0 (total 11.2) | +11,5 : 44%
+  - Corners : 7.2 - 3.9 (total 11.1) | +11,5 : 43%
+  - Fautes : 11.8 - 8.5 (total 20.3) | +20,5 : 47%
+  - Cartons jaunes : 2.6 - 1.7 (total 4.3) | +4,5 : 42%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+- **FC Augsburg - SC Paderborn 07** (14:30 UTC)
+  - 1: 66% | N: 17% | 2: 17%
+  - Buts : 2.7 - 1.4 | score probable : 2-1 | +2,5 : 77% | 2 marquent : 70%
+  - Tirs cadrés : 8.2 - 4.0 (total 12.3) | +12,5 : 45%
+  - Corners : 6.6 - 3.6 (total 10.2) | +10,5 : 44%
+  - Fautes : 8.7 - 10.0 (total 18.8) | +18,5 : 51%
+  - Cartons jaunes : 1.5 - 1.2 (total 2.7) | +2,5 : 51%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **RB Leipzig - Borussia Dortmund** (17:30 UTC)
+  - 1: 46% | N: 22% | 2: 31%
+  - Buts : 1.9 - 1.5 | score probable : 1-1 | +2,5 : 66% | 2 marquent : 67%
+  - Tirs cadrés : 6.4 - 5.1 (total 11.5) | +11,5 : 48%
+  - Corners : 6.1 - 5.0 (total 11.1) | +11,5 : 43%
+  - Fautes : 10.4 - 11.9 (total 22.3) | +22,5 : 47%
+  - Cartons jaunes : 1.4 - 1.7 (total 3.0) | +3,5 : 36%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+
+## La Liga
+
+- **Sevilla FC - Real Racing Club de Santander** (13:00 UTC)
+  - 1: 60% | N: 19% | 2: 21%
+  - Buts : 2.4 - 1.4 | score probable : 2-1 | +2,5 : 72% | 2 marquent : 67%
+  - Tirs cadrés : 6.6 - 4.3 (total 10.9) | +10,5 : 53%
+  - Corners : 6.8 - 3.4 (total 10.2) | +10,5 : 44%
+  - Fautes : 15.1 - 11.6 (total 26.6) | +26,5 : 50%
+  - Cartons jaunes : 2.8 - 2.2 (total 5.0) | +4,5 : 55%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Valencia CF - RCD Espanyol de Barcelona** (15:15 UTC)
+  - 1: 31% | N: 32% | 2: 37%
+  - Buts : 0.9 - 1.0 | score probable : 0-0 | +2,5 : 29% | 2 marquent : 37%
+  - Tirs cadrés : 3.6 - 3.7 (total 7.3) | +7,5 : 45%
+  - Corners : 5.3 - 4.1 (total 9.4) | +9,5 : 46%
+  - Fautes : 14.0 - 13.6 (total 27.6) | +27,5 : 50%
+  - Cartons jaunes : 2.9 - 2.8 (total 5.7) | +5,5 : 50%
+  - Tendance : Extérieur ou nul (N2) | fiabilité : bonne
+- **CA Osasuna - Villarreal CF** (17:30 UTC)
+  - 1: 22% | N: 24% | 2: 55%
+  - Buts : 1.0 - 1.7 | score probable : 1-1 | +2,5 : 52% | 2 marquent : 52%
+  - Tirs cadrés : 3.4 - 4.4 (total 7.9) | +7,5 : 53%
+  - Corners : 4.2 - 6.1 (total 10.3) | +10,5 : 45%
+  - Fautes : 14.7 - 10.9 (total 25.5) | +25,5 : 49%
+  - Cartons jaunes : 2.5 - 1.8 (total 4.4) | +4,5 : 44%
+  - Tendance : Victoire extérieur | fiabilité : bonne
+- **FC Barcelona - Real Sociedad de Fútbol** (20:00 UTC)
+  - 1: 89% | N: 5% | 2: 3%
+  - Buts : 4.8 - 1.1 | score probable : 4-1 | +2,5 : 91% | 2 marquent : 65%
+  - Tirs cadrés : 10.1 - 3.6 (total 13.7) | +13,5 : 50%
+  - Corners : 7.3 - 4.0 (total 11.3) | +11,5 : 45%
+  - Fautes : 9.9 - 11.2 (total 21.1) | +21,5 : 45%
+  - Cartons jaunes : 1.8 - 2.6 (total 4.4) | +4,5 : 44%
   - Tendance : Victoire domicile | fiabilité : bonne
 
 ## Série A
 
-- **Frosinone Calcio - SS Lazio** (17:30 UTC)
-  - 1: 29% | N: 21% | 2: 50%
-  - Buts : 1.6 - 2.1 | score probable : 1-2 | +2,5 : 72% | 2 marquent : 70%
-  - Tirs cadrés : 6.8 - 5.2 (total 12.0) | +11,5 : 54%
-  - Corners : 7.0 - 5.8 (total 12.8) | +12,5 : 51%
-  - Fautes : 16.7 - 11.1 (total 27.8) | +27,5 : 51%
-  - Cartons jaunes : 3.0 - 1.9 (total 4.8) | +4,5 : 53%
-  - Tendance : Victoire extérieur | fiabilité : bonne
-- **US Lecce - FC Internazionale Milano** (19:45 UTC)
-  - 1: 16% | N: 17% | 2: 67%
-  - Buts : 1.2 - 2.6 | score probable : 1-2 | +2,5 : 74% | 2 marquent : 66%
-  - Tirs cadrés : 4.4 - 5.9 (total 10.3) | +10,5 : 45%
-  - Corners : 4.3 - 5.7 (total 10.1) | +10,5 : 42%
-  - Fautes : 11.9 - 9.3 (total 21.2) | +21,5 : 46%
-  - Cartons jaunes : 2.0 - 1.1 (total 3.1) | +3,5 : 37%
-  - Tendance : Victoire extérieur | fiabilité : bonne
+- **US Sassuolo Calcio - Parma Calcio 1913** (14:00 UTC)
+  - 1: 47% | N: 26% | 2: 26%
+  - Buts : 1.5 - 1.0 | score probable : 1-1 | +2,5 : 45% | 2 marquent : 49%
+  - Tirs cadrés : 5.3 - 4.1 (total 9.4) | +9,5 : 47%
+  - Corners : 5.6 - 4.1 (total 9.7) | +9,5 : 50%
+  - Fautes : 12.4 - 11.3 (total 23.7) | +23,5 : 50%
+  - Cartons jaunes : 1.3 - 2.2 (total 3.5) | +3,5 : 47%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+- **AC Milan - Como 1907** (17:00 UTC)
+  - 1: 45% | N: 26% | 2: 29%
+  - Buts : 1.4 - 1.1 | score probable : 1-1 | +2,5 : 47% | 2 marquent : 51%
+  - Tendance : Domicile ou nul (1N) | fiabilité : indicative (buts seulement)
+- **AS Roma - Juventus FC** (19:45 UTC)
+  - 1: 64% | N: 19% | 2: 17%
+  - Buts : 2.2 - 1.0 | score probable : 2-1 | +2,5 : 63% | 2 marquent : 58%
+  - Tirs cadrés : 4.5 - 4.1 (total 8.6) | +8,5 : 50%
+  - Corners : 5.9 - 4.7 (total 10.6) | +10,5 : 49%
+  - Fautes : 10.8 - 10.1 (total 20.9) | +20,5 : 52%
+  - Cartons jaunes : 2.3 - 1.2 (total 3.5) | +3,5 : 47%
+  - Tendance : Victoire domicile | fiabilité : bonne
+
+## Premier League
+
+- **Brentford FC - Newcastle United FC** (12:30 UTC)
+  - 1: 61% | N: 22% | 2: 17%
+  - Buts : 1.8 - 0.8 | score probable : 1-0 | +2,5 : 50% | 2 marquent : 48%
+  - Tirs cadrés : 4.8 - 3.6 (total 8.4) | +8,5 : 47%
+  - Corners : 4.2 - 4.9 (total 9.1) | +9,5 : 43%
+  - Fautes : 11.8 - 12.3 (total 24.1) | +24,5 : 45%
+  - Cartons jaunes : 1.8 - 3.0 (total 4.9) | +4,5 : 54%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Leeds United FC - Fulham FC** (15:00 UTC)
+  - 1: 54% | N: 27% | 2: 18%
+  - Buts : 1.4 - 0.7 | score probable : 1-0 | +2,5 : 35% | 2 marquent : 38%
+  - Tendance : Victoire domicile | fiabilité : indicative (buts seulement)
+- **Manchester City FC - Hull City AFC** (15:00 UTC)
+  - 1: 45% | N: 25% | 2: 30%
+  - Buts : 1.6 - 1.2 | score probable : 1-1 | +2,5 : 53% | 2 marquent : 56%
+  - Tendance : Domicile ou nul (1N) | fiabilité : indicative (buts seulement)
+- **AFC Bournemouth - Coventry City FC** (15:00 UTC)
+  - 1: 64% | N: 19% | 2: 17%
+  - Buts : 2.2 - 1.0 | score probable : 2-1 | +2,5 : 63% | 2 marquent : 58%
+  - Tirs cadrés : 6.5 - 3.1 (total 9.6) | +9,5 : 49%
+  - Corners : 6.1 - 3.2 (total 9.2) | +9,5 : 44%
+  - Fautes : 12.4 - 11.5 (total 23.9) | +23,5 : 52%
+  - Cartons jaunes : 1.6 - 1.4 (total 3.0) | +2,5 : 57%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Liverpool FC - Tottenham Hotspur FC** (17:30 UTC)
+  - 1: 45% | N: 30% | 2: 25%
+  - Buts : 1.2 - 0.8 | score probable : 1-0 | +2,5 : 33% | 2 marquent : 39%
+  - Tirs cadrés : 4.6 - 3.6 (total 8.1) | +8,5 : 43%
+  - Corners : 5.9 - 5.3 (total 11.2) | +11,5 : 44%
+  - Fautes : 13.3 - 12.0 (total 25.3) | +25,5 : 47%
+  - Cartons jaunes : 2.0 - 2.2 (total 4.2) | +4,5 : 41%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
 
 ## Championship
 
-- **West Bromwich Albion FC - Sheffield United FC** (20:00 UTC)
-  - 1: 47% | N: 27% | 2: 26%
-  - Buts : 1.4 - 0.9 | score probable : 1-0 | +2,5 : 41% | 2 marquent : 46%
-  - Tirs cadrés : 3.9 - 3.2 (total 7.1) | +7,5 : 42%
-  - Corners : 7.3 - 4.0 (total 11.3) | +11,5 : 46%
-  - Fautes : 12.2 - 13.0 (total 25.2) | +25,5 : 46%
-  - Cartons jaunes : 2.2 - 2.3 (total 4.5) | +4,5 : 46%
+- **Bristol City FC - Cardiff City FC** (12:30 UTC)
+  - 1: 31% | N: 23% | 2: 46%
+  - Buts : 1.4 - 1.8 | score probable : 1-1 | +2,5 : 62% | 2 marquent : 63%
+  - Tirs cadrés : 5.3 - 5.0 (total 10.3) | +10,5 : 46%
+  - Corners : 5.9 - 7.0 (total 12.9) | +12,5 : 52%
+  - Fautes : 11.2 - 10.1 (total 21.3) | +21,5 : 47%
+  - Cartons jaunes : 1.8 - 1.5 (total 3.3) | +3,5 : 41%
+  - Tendance : Extérieur ou nul (N2) | fiabilité : bonne
+- **Millwall FC - Charlton Athletic FC** (12:30 UTC)
+  - 1: 45% | N: 26% | 2: 29%
+  - Buts : 1.5 - 1.1 | score probable : 1-1 | +2,5 : 48% | 2 marquent : 52%
+  - Tirs cadrés : 4.5 - 3.7 (total 8.2) | +8,5 : 43%
+  - Corners : 6.3 - 5.0 (total 11.3) | +11,5 : 46%
+  - Fautes : 10.5 - 10.7 (total 21.3) | +21,5 : 47%
+  - Cartons jaunes : 1.8 - 2.2 (total 4.0) | +3,5 : 56%
   - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+- **Birmingham City FC - West Ham United FC** (12:30 UTC)
+  - 1: 46% | N: 24% | 2: 30%
+  - Buts : 1.7 - 1.4 | score probable : 1-1 | +2,5 : 59% | 2 marquent : 61%
+  - Tirs cadrés : 4.5 - 5.1 (total 9.7) | +9,5 : 50%
+  - Corners : 3.8 - 5.7 (total 9.6) | +9,5 : 49%
+  - Fautes : 10.6 - 11.9 (total 22.5) | +22,5 : 48%
+  - Cartons jaunes : 1.5 - 2.0 (total 3.5) | +3,5 : 46%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+- **Swansea City AFC - Preston North End FC** (12:30 UTC)
+  - 1: 64% | N: 20% | 2: 16%
+  - Buts : 2.1 - 0.9 | score probable : 2-0 | +2,5 : 58% | 2 marquent : 54%
+  - Tirs cadrés : 5.7 - 2.7 (total 8.4) | +8,5 : 46%
+  - Corners : 7.4 - 4.3 (total 11.7) | +11,5 : 51%
+  - Fautes : 8.4 - 12.3 (total 20.7) | +20,5 : 51%
+  - Cartons jaunes : 1.4 - 2.5 (total 3.9) | +3,5 : 56%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Watford FC - Bolton Wanderers FC** (12:30 UTC)
+  - 1: 32% | N: 24% | 2: 44%
+  - Buts : 1.4 - 1.6 | score probable : 1-1 | +2,5 : 58% | 2 marquent : 60%
+  - Tirs cadrés : 4.4 - 4.7 (total 9.1) | +9,5 : 42%
+  - Corners : 5.1 - 4.3 (total 9.4) | +9,5 : 46%
+  - Fautes : 11.3 - 9.7 (total 21.0) | +21,5 : 44%
+  - Cartons jaunes : 2.1 - 1.9 (total 3.9) | +3,5 : 56%
+  - Tendance : Extérieur ou nul (N2) | fiabilité : bonne
+- **Middlesbrough FC - Portsmouth FC** (15:00 UTC)
+  - 1: 56% | N: 25% | 2: 18%
+  - Buts : 1.6 - 0.8 | score probable : 1-0 | +2,5 : 41% | 2 marquent : 42%
+  - Tirs cadrés : 4.9 - 2.5 (total 7.5) | +7,5 : 47%
+  - Corners : 5.1 - 4.4 (total 9.5) | +9,5 : 48%
+  - Fautes : 11.4 - 11.7 (total 23.1) | +23,5 : 46%
+  - Cartons jaunes : 1.4 - 1.8 (total 3.2) | +3,5 : 40%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Norwich City FC - Wolverhampton Wanderers FC** (15:00 UTC)
+  - 1: 34% | N: 25% | 2: 41%
+  - Buts : 1.4 - 1.5 | score probable : 1-1 | +2,5 : 56% | 2 marquent : 59%
+  - Tirs cadrés : 3.9 - 3.8 (total 7.7) | +7,5 : 50%
+  - Corners : 4.3 - 4.7 (total 9.0) | +8,5 : 54%
+  - Fautes : 11.1 - 12.5 (total 23.5) | +23,5 : 49%
+  - Cartons jaunes : 2.0 - 1.9 (total 3.9) | +3,5 : 55%
+  - Tendance : Extérieur ou nul (N2) | fiabilité : bonne
+- **Burnley FC - Stoke City FC** (15:00 UTC)
+  - 1: 53% | N: 24% | 2: 23%
+  - Buts : 1.7 - 1.0 | score probable : 1-1 | +2,5 : 51% | 2 marquent : 52%
+  - Tirs cadrés : 4.4 - 4.0 (total 8.3) | +8,5 : 45%
+  - Corners : 6.3 - 4.4 (total 10.7) | +10,5 : 51%
+  - Fautes : 9.4 - 9.1 (total 18.5) | +18,5 : 49%
+  - Cartons jaunes : 1.8 - 2.0 (total 3.7) | +3,5 : 51%
+  - Tendance : Victoire domicile | fiabilité : bonne
+- **Derby County FC - Lincoln City FC** (15:00 UTC)
+  - 1: 40% | N: 27% | 2: 33%
+  - Buts : 1.3 - 1.2 | score probable : 1-1 | +2,5 : 45% | 2 marquent : 50%
+  - Tendance : Domicile ou nul (1N) | fiabilité : indicative (buts seulement)
+- **Wrexham AFC - Queens Park Rangers FC** (15:00 UTC)
+  - 1: 41% | N: 30% | 2: 29%
+  - Buts : 1.1 - 0.9 | score probable : 1-0 | +2,5 : 34% | 2 marquent : 41%
+  - Tirs cadrés : 3.2 - 3.7 (total 6.9) | +6,5 : 53%
+  - Corners : 4.4 - 4.4 (total 8.9) | +8,5 : 53%
+  - Fautes : 11.0 - 8.7 (total 19.7) | +19,5 : 51%
+  - Cartons jaunes : 1.2 - 1.7 (total 2.9) | +2,5 : 55%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+- **Southampton FC - Blackburn Rovers FC** (15:00 UTC)
+  - 1: 54% | N: 23% | 2: 23%
+  - Buts : 1.8 - 1.1 | score probable : 1-1 | +2,5 : 56% | 2 marquent : 56%
+  - Tirs cadrés : 4.6 - 4.5 (total 9.1) | +9,5 : 42%
+  - Corners : 6.4 - 5.3 (total 11.7) | +11,5 : 50%
+  - Fautes : 9.3 - 13.6 (total 22.9) | +22,5 : 52%
+  - Cartons jaunes : 2.2 - 2.7 (total 4.8) | +4,5 : 53%
+  - Tendance : Victoire domicile | fiabilité : bonne
+
+## Liga Portugal
+
+- **FC Alverca - Gil Vicente FC** (18:00 UTC)
+  - 1: 38% | N: 28% | 2: 34%
+  - Buts : 1.2 - 1.2 | score probable : 1-1 | +2,5 : 43% | 2 marquent : 49%
+  - Tirs cadrés : 3.9 - 3.5 (total 7.4) | +7,5 : 46%
+  - Corners : 4.7 - 3.5 (total 8.3) | +8,5 : 44%
+  - Fautes : 14.5 - 14.1 (total 28.6) | +28,5 : 50%
+  - Cartons jaunes : 2.0 - 2.0 (total 3.9) | +3,5 : 56%
+  - Tendance : Domicile ou nul (1N) | fiabilité : bonne
+- **FC Arouca - Casa Pia AC** (20:30 UTC)
+  - 1: 53% | N: 29% | 2: 18%
+  - Buts : 1.3 - 0.6 | score probable : 1-0 | +2,5 : 31% | 2 marquent : 34%
+  - Tirs cadrés : 4.9 - 2.9 (total 7.9) | +7,5 : 53%
+  - Corners : 5.6 - 4.1 (total 9.7) | +9,5 : 50%
+  - Fautes : 12.7 - 10.7 (total 23.4) | +23,5 : 48%
+  - Cartons jaunes : 2.4 - 2.5 (total 4.9) | +4,5 : 54%
+  - Tendance : Victoire domicile | fiabilité : bonne
 
 
 _Estimations statistiques, aucune garantie de résultat._
